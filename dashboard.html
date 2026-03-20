@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard Clientes</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-storage.js"></script>
+<script src="app.js"></script>
+</head>
+<body>
+<div class="container">
+<h2>Dashboard</h2>
+<button onclick="logout()">Cerrar sesión</button>
+
+<div class="card">
+  <h3>Agregar Cliente</h3>
+  <input id="nombre" placeholder="Nombre">
+  <input id="cedula" placeholder="000-0000000-0">
+  <input type="file" id="foto">
+  <select id="estado">
+    <option value="pagado">Pagado</option>
+    <option value="no-pagado">No pagado</option>
+  </select>
+  <select id="roja">
+    <option value="no">Normal</option>
+    <option value="si">Lista Roja</option>
+  </select>
+  <button onclick="guardarCliente()">Guardar Cliente</button>
+</div>
+
+<h3>Clientes</h3>
+<div id="clientes"></div>
+</div>
+</body>
+</html>

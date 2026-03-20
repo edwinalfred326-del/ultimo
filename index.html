@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Sistema Clientes PRO</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js"></script>
+<script src="app.js"></script>
+</head>
+<body>
+<div class="container">
+  <h2>Login</h2>
+  <input id="loginEmail" type="email" placeholder="Correo">
+  <input id="loginPassword" type="password" placeholder="Contraseña">
+  <button onclick="login()">Entrar</button>
+
+  <h2>Crear Usuario</h2>
+  <input id="newEmail" type="email" placeholder="Correo">
+  <input id="newPassword" type="password" placeholder="Contraseña">
+  <button onclick="crearUsuario()">Crear Usuario</button>
+</div>
+</body>
+</html>
